@@ -67,7 +67,7 @@ const Publications: Publication[] = [
         conference: "EMNLP 2026",
         title: "Repetition over Diversity: High-Signal Data Filtering for Sample-Efficient German Language Modeling",
         authors: "Ansar Aynetdinov, Patrick Haller and Alan Akbik",
-        links: [{ label: "PDF", url: "https://aclanthology.org/2026.emnlp-main.1473/" }, { label: "Models", url: "https://huggingface.co/Boldt" }],
+        links: [{ label: "PDF", url: "https://aclanthology.org/2026.emnlp-main.1473/" }],
         footnote: "Proceedings of The 2026 Conference on Empirical Methods in Natural Language Processing (Main Conference) - 🏆 SAC Highlight Award 🏆!",
     },
     {

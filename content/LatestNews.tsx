@@ -30,6 +30,15 @@ import type { PinnedMessage, TimelineEntryData } from "@/content/types";
 
 const LatestNews: TimelineEntryData[] = [
     {
+        date: "2026-11-14",
+        category: "Paper accepted",
+        conference: "EACL 2027",
+        content: <>
+            Our paper &quot;Error-Type-Aware Loss Reweighting for Robust Named Entity Recognition with Noisy LLM Labels&quot;
+            accepted to <InlineLink href="https://2027.eacl.org/" target="_blank">EACL 2027</InlineLink> (findings)!
+        </>,
+    },
+    {
         date: "2026-09-15",
         category: "Paper accepted",
         conference: "EMNLP 2026",
@@ -151,7 +160,7 @@ const LatestNews: TimelineEntryData[] = [
         </>,
     },
     {
-        date: "2025-05-05",
+        date: "2026-05-05",
         category: "New Paper",
         conference: "arXiv 2026",
         content: <>
@@ -344,7 +353,7 @@ const LatestNews: TimelineEntryData[] = [
     {
         date: "2025-04-19",
         category: "New Paper",
-        conference: "arXiv 2024",
+        conference: "arXiv 2025",
         content: <>
             Our paper &quot;Empirical Evaluation of Knowledge Distillation from Transformers to Subquadratic Language Models&quot;
             now on <InlineLink href="https://arxiv.org/abs/2504.14366" target="_blank">arXiv</InlineLink>!
