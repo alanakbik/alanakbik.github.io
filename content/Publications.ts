@@ -8,6 +8,22 @@ import type { Publication } from "@/content/types";
 const Publications: Publication[] = [
     {
         year: 2027,
+        conference: "ICLR 2027",
+        title: "Language-Reasoning JEPA: Searching Imagined Futures over Language",
+        authors: "Filipe Laitenberger, Patrick Haller and Alan Akbik",
+        links: [],
+        footnote: "International Conference on Learning Representations: ICLR 2027 (to appear)",
+    },
+    {
+        year: 2027,
+        conference: "ICLR 2027",
+        title: "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+        authors: "Filipe Laitenberger, Dawid Jan Kopiczko, Patrick Haller, Yuki M Asano and Alan Akbik",
+        links: [],
+        footnote: "International Conference on Learning Representations: ICLR 2027 (to appear)",
+    },
+    {
+        year: 2027,
         conference: "EACL 2027",
         title: "Error-Type-Aware Loss Reweighting for Robust Named Entity Recognition with Noisy LLM Labels",
         authors: "Elena Merdjanovska, Jonas Golde and Alan Akbik",

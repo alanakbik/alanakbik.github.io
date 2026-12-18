@@ -30,6 +30,24 @@ import type { PinnedMessage, TimelineEntryData } from "@/content/types";
 
 const LatestNews: TimelineEntryData[] = [
     {
+        date: "2026-12-17",
+        category: "Paper accepted",
+        conference: "ICLR 2027",
+        content: <>
+            Our paper &quot;Language-Reasoning JEPA: Searching Imagined Futures over Language&quot;
+            accepted to <InlineLink href="https://iclr.cc/" target="_blank">ICLR 2027</InlineLink> (main conference)!
+        </>,
+    },
+    {
+        date: "2026-12-17",
+        category: "Paper accepted",
+        conference: "ICLR 2027",
+        content: <>
+            Our paper &quot;Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs&quot;
+            accepted to <InlineLink href="https://iclr.cc/" target="_blank">ICLR 2027</InlineLink> (main conference)!
+        </>,
+    },
+    {
         date: "2026-11-14",
         category: "Paper accepted",
         conference: "EACL 2027",
@@ -408,10 +426,11 @@ const LatestNews: TimelineEntryData[] = [
 
 export const PinnedMessages: PinnedMessage[] = [
     {
-        title: "New fully funded PhD position available!",
+        title: "Two papers accepted to ICLR 2027!",
         content: <>
-            We're hiring: A new <InlineLink href="https://www.hu-berlin.de/universitaet/arbeiten-an-der-hu/stellenangebote/details/wiss-mitarbeiterin-m-w-d-auf-dem-gebiet-des-maschinellen-lernens-dr-170-26" target="_blank">fully funded PhD position</InlineLink> at our chair available.
-            We are looking for exceptional students with a very strong ML/NLP background. Apply until November 15th, 2026! </>,
+            Our papers &quot;Language-Reasoning JEPA: Searching Imagined Futures over Language&quot; and
+            &quot;Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs&quot;
+            have been accepted to <InlineLink href="https://iclr.cc/" target="_blank">ICLR 2027</InlineLink> main conference! </>,
     },
 ];
 
